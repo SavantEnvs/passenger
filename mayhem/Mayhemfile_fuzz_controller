@@ -1,0 +1,11 @@
+project: savantenvs/passenger
+target: fuzz-controller
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-controller/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_controller
+    libfuzzer: true
+    timeout: 5

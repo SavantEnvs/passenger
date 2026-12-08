@@ -1,0 +1,1 @@
+{"app_start_command": "ruby app.rb --port $PORT", "app_supports_kuria_protocol": true}

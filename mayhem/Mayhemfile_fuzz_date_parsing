@@ -1,0 +1,11 @@
+project: savantenvs/passenger
+target: fuzz-date-parsing
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-date-parsing/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_date_parsing
+    libfuzzer: true
+    timeout: 5

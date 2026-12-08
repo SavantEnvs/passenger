@@ -1,0 +1,5 @@
+GET /foo?bar=1 HTTP/1.1
+Host: example.com
+Cookie: a=b
+Content-Type: application/json
+

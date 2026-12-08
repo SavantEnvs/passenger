@@ -1,0 +1,4 @@
+name=world
+cond=true
+
+hello {{name}} {{if cond}}yes{{/if}} {{x|raw,default=<d>}}

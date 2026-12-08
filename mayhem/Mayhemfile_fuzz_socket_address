@@ -1,0 +1,11 @@
+project: savantenvs/passenger
+target: fuzz-socket-address
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-socket-address/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_socket_address
+    libfuzzer: true
+    timeout: 5

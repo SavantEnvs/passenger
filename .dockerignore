@@ -1,0 +1,4 @@
+# Commit-image build context: the full repo incl. .git; only local build outputs are dropped.
+mayhem/out-fuzz/
+mayhem/out-test/
+/fuzz_*

@@ -1,0 +1,11 @@
+project: savantenvs/passenger
+target: fuzz-http-request-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-http-request-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_http_request_parser
+    libfuzzer: true
+    timeout: 5

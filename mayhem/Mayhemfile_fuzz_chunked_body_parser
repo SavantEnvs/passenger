@@ -1,0 +1,11 @@
+project: savantenvs/passenger
+target: fuzz-chunked-body-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-chunked-body-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_chunked_body_parser
+    libfuzzer: true
+    timeout: 5
